@@ -13,6 +13,8 @@ if (isset ($_SERVER['HTTP_ORIGIN'])) {
 
 // test 3
 
+// test 4
+
 function authenticate(){
     global $pdo;
     if (!(array_key_exists('username', $_POST) && array_key_exists('mdp', $_POST))) {
