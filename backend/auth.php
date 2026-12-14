@@ -9,6 +9,7 @@ if (isset ($_SERVER['HTTP_ORIGIN'])) {
 
 // test
 
+// test 2
 
 function authenticate(){
     global $pdo;
